@@ -1,0 +1,4 @@
+Rohit, 22, 85
+Meera, 21, 79
+Anika, 20, 92
+Karan, 23, 88
